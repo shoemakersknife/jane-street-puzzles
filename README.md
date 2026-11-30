@@ -2,7 +2,7 @@
 
 ## puzzles ive solved
 
-usernames: Michael Kim, michael kim (rutgers), Michael Kim (Rutgers '27)
+usernames: Michael Kim, michael kim (rutgers), Michael Kim (Rutgers '27), Michael Kim (Rutgers '28)
 
 see me on the leaderboard!
 
