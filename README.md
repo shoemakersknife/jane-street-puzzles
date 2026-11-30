@@ -8,8 +8,10 @@ see me on the leaderboard!
 
 | Problem |
 |------------|
+|   [November 2026](https://www.janestreet.com/puzzles/current-puzzle/)  |
 |   [July 2026](https://www.janestreet.com/puzzles/pent-up-frustration-3-knight-moves-7-solution/)  |
 |   [June 2026](https://www.janestreet.com/puzzles/regional-artwork-solution/)  |
 |   [October 2025](https://www.janestreet.com/puzzles/robot-baseball-solution/)  |
 |   [July 2023](https://www.janestreet.com/puzzles/choco-banana-solution/) |
 |   [May 2023](https://www.janestreet.com/puzzles/game-night-solution/)  |
+
