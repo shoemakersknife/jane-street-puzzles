@@ -9,7 +9,7 @@ see me on the leaderboard!
 | Problem |
 |------------|
 |   [December 2026]()  |
-|   [November 2026](https://www.janestreet.com/puzzles/pressure-points-index-solution/)  |
+|   [November 2026](https://www.janestreet.com/puzzles/pressure-points-solution/)  |
 |   [July 2026](https://www.janestreet.com/puzzles/pent-up-frustration-3-knight-moves-7-solution/)  |
 |   [June 2026](https://www.janestreet.com/puzzles/regional-artwork-solution/)  |
 |   [October 2025](https://www.janestreet.com/puzzles/robot-baseball-solution/)  |
