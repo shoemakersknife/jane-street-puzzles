@@ -8,6 +8,7 @@ see me on the leaderboard!
 
 | Problem |
 |------------|
+|   [December 2026]()  |
 |   [November 2026](https://www.janestreet.com/puzzles/current-puzzle/)  |
 |   [July 2026](https://www.janestreet.com/puzzles/pent-up-frustration-3-knight-moves-7-solution/)  |
 |   [June 2026](https://www.janestreet.com/puzzles/regional-artwork-solution/)  |
